@@ -1,8 +1,8 @@
 # st3-Import: Handbuch
 
-**Version:** 1.0.1  
+**Version:** 1.0.2  
 **Autor:** Fabian Schöpflin  
-**Datum:** 30. Mai 2026
+**Datum:** 6. Dezember 2026
 
 ## Übersicht
 
