@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Literal
 
 # --- Version ---
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 
 # --- Logging-System ---
 logger = logging.getLogger("st3_converter")
