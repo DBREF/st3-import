@@ -1,5 +1,5 @@
 # st3-Import: cli.py
-# Copyright (c) 2026 Fabian Schöpflin. Alle Rechte vorbehalten.
+# Copyright (c) 2026 Fabian Schöpflin. MIT-Lizenz, siehe LICENSE.
 
 # --- Standardbibliotheken ---
 import argparse
